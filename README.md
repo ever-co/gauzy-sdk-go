@@ -5,7 +5,7 @@ Official Go SDK for the [Ever Gauzy](https://gauzy.co) API, auto-generated using
 ## Installation
 
 ```bash
-go get github.com/ever-co/ever-gauzy-sdk-go
+go get github.com/ever-co/gauzy-sdk-go
 ```
 
 ## Quick Start
@@ -17,7 +17,7 @@ import (
 	"context"
 	"fmt"
 
-	evergauzy "github.com/ever-co/ever-gauzy-sdk-go/pkg/evergauzy"
+	evergauzy "github.com/ever-co/gauzy-sdk-go/pkg/evergauzy"
 	auth "github.com/microsoft/kiota-abstractions-go/authentication"
 	http "github.com/microsoft/kiota-http-go"
 )

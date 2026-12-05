@@ -1,4 +1,4 @@
-module github.com/ever-co/ever-gauzy-sdk-go
+module github.com/ever-co/gauzy-sdk-go
 
 go 1.22
 
