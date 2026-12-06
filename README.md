@@ -52,8 +52,8 @@ The Gauzy API supports multiple authentication methods:
 ## Development
 
 ```bash
-git clone https://github.com/ever-co/ever-gauzy-sdk-go.git
-cd ever-gauzy-sdk-go
+git clone https://github.com/ever-co/gauzy-sdk-go.git
+cd gauzy-sdk-go
 go mod tidy
 go build ./...
 go test ./...
@@ -72,4 +72,4 @@ This SDK is licensed under the [MIT](LICENSE) license.
 
 - [Ever Gauzy](https://gauzy.co)
 - [API Documentation](https://docs.gauzy.co)
-- [GitHub](https://github.com/ever-co/ever-gauzy)
+- [GitHub](https://github.com/ever-co/gauzy)
