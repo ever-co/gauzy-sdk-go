@@ -53,7 +53,7 @@ The Gauzy API supports multiple authentication methods:
 
 ```bash
 git clone https://github.com/ever-co/gauzy-sdk-go.git
-cd ever-gauzy-sdk-go
+cd gauzy-sdk-go
 go mod tidy
 go build ./...
 go test ./...
